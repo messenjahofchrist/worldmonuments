@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # World Monuments — Minecraft Bedrock Add-On (v1, Overworld)
 
 A travelable world where you visit famous monuments organized by **country → state/province → city**,
@@ -238,3 +239,7 @@ Packaging a standalone `.mctemplate` (for sharing the *empty* template) is possi
 - 🏛️ Replace name-banner placeholders with imported monument **structures**.
 - 🗺️ Optional fast-travel "tour" menu between monuments.
 ```
+=======
+# worldmonuments
+minecraft add-on by Saul Gautreaux
+>>>>>>> 41320a9161c0f4500b9df3bb6252714720374296
