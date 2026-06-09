@@ -1,0 +1,36 @@
+{
+	"format_version": "1.16.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.wm_car",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 2,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{ "origin": [-12, 4, -20], "size": [24, 8, 40], "uv": [0, 0] },
+						{ "origin": [-10, 12, -6], "size": [20, 8, 18], "uv": [0, 24] }
+					]
+				},
+				{
+					"name": "wheels",
+					"parent": "body",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{ "origin": [-14, 0, -16], "size": [4, 6, 6], "uv": [0, 48] },
+						{ "origin": [10, 0, -16], "size": [4, 6, 6], "uv": [20, 48] },
+						{ "origin": [-14, 0, 10], "size": [4, 6, 6], "uv": [0, 48] },
+						{ "origin": [10, 0, 10], "size": [4, 6, 6], "uv": [20, 48] }
+					]
+				}
+			]
+		}
+	]
+}

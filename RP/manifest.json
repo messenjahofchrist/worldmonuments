@@ -1,0 +1,23 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "WorldMonuments RP",
+		"description": "World Monuments - resources: car model, textures, and on-screen text.",
+		"uuid": "92ef733c-18fa-4af8-8813-001cf772edd9",
+		"version": [1, 0, 0],
+		"min_engine_version": [1, 21, 130]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "7bd25e23-8408-4d41-a181-916703f08d58",
+			"version": [1, 0, 0]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "13bbd72d-bf1b-4667-902c-83a5679c3c0b",
+			"version": [1, 0, 0]
+		}
+	]
+}

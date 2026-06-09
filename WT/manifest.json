@@ -1,0 +1,48 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"bridge."
+		],
+		"generated_with": {
+			"bridge": [
+				"2.7.54"
+			],
+			"dash": [
+				"0.11.7"
+			]
+		}
+	},
+	"header": {
+		"name": "pack.name",
+		"description": "pack.description",
+		"min_engine_version": [
+			1,
+			21,
+			120
+		],
+		"uuid": "1b6cb50c-8e35-45f9-9499-075d2e31926d",
+		"version": [
+			1,
+			0,
+			0
+		],
+		"lock_template_options": true,
+		"base_game_version": [
+			1,
+			21,
+			130
+		]
+	},
+	"modules": [
+		{
+			"type": "world_template",
+			"uuid": "07a1c26b-81c1-490e-8909-7e94e9f45a7d",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	]
+}

@@ -1,0 +1,13 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "wm:car",
+			"materials": { "default": "entity_alphatest" },
+			"textures": { "default": "textures/entity/car" },
+			"geometry": { "default": "geometry.wm_car" },
+			"spawn_egg": { "base_color": "#2e62d2", "overlay_color": "#14141c" },
+			"render_controllers": ["controller.render.default"]
+		}
+	}
+}

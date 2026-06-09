@@ -1,0 +1,18 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:recipe_shaped": {
+		"description": { "identifier": "wm:car_key" },
+		"tags": ["crafting_table"],
+		"pattern": [
+			" I ",
+			"IGI",
+			" I "
+		],
+		"key": {
+			"I": { "item": "minecraft:iron_ingot" },
+			"G": { "item": "minecraft:gold_ingot" }
+		},
+		"unlock": { "context": "AlwaysUnlocked" },
+		"result": { "item": "wm:car_key", "count": 1 }
+	}
+}

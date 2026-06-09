@@ -1,0 +1,16 @@
+## Resource pack display name (shown in the in-game pack list)
+pack.name=World Monuments RP
+pack.description=Car model, textures, and on-screen text.
+
+## Item names
+item.wm:car_key=Car Key
+item.wm:car_key.name=Car Key
+
+## Entity / spawn egg names
+entity.wm:car=Car
+entity.wm:car.name=Car
+item.spawn_egg.entity.wm:car=Spawn Car
+item.spawn_egg.entity.wm:car.name=Spawn Car
+
+## Ride prompt
+action.interact.drive=Drive
